@@ -438,13 +438,15 @@ export function createApp({
 const isDirectRun = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 if (isDirectRun) {
   const PORT = Number(process.env.PORT) || 3001;
+  // Render (and most hosts) need the server to bind on all interfaces.
+  const HOST = process.env.HOST || (process.env.NODE_ENV === 'production' ? '0.0.0.0' : '127.0.0.1');
   const store = createWorkspaceStore();
   store
     .init()
     .then(() => {
       const app = createApp({ store });
-      app.listen(PORT, '127.0.0.1', () => {
-        console.log(`LexTech Multilingual IP RAG Server listening on http://127.0.0.1:${PORT}`);
+      app.listen(PORT, HOST, () => {
+        console.log(`LexTech Multilingual IP RAG Server listening on http://${HOST}:${PORT}`);
       });
     })
     .catch((err) => {
