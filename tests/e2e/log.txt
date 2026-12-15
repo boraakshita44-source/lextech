@@ -1,0 +1,91 @@
+signed up as e2e.1796587995554@lextech.test; providers={"local":true,"gemini":false,"openai":false}
+  Q01 [en] … 3 cites 295ms lang✓
+  Q01 [hi] … 3 cites 287ms lang✓
+  Q01 [es] … 1 cites 290ms lang✗
+  Q01 [fr] … NO-MATCH 647ms lang✗
+  Q01 [de] … 1 cites 814ms lang✓
+  Q01 [ja] … 3 cites 270ms lang✓
+  Q01 [zh] … 1 cites 464ms lang✓
+  Q01 [pt] … 1 cites 272ms lang✗
+  Q02 [en] … 1 cites 513ms lang✓
+  Q02 [hi] … 2 cites 199ms lang✓
+  Q02 [es] … 1 cites 174ms lang✗
+  Q02 [fr] … NO-MATCH 169ms lang✗
+  Q02 [de] … 1 cites 173ms lang✗
+  Q02 [ja] … NO-MATCH 190ms lang✓
+  Q02 [zh] … 1 cites 155ms lang✓
+  Q02 [pt] … 1 cites 185ms lang✗
+  Q03 [en] … 1 cites 439ms lang✓
+  Q03 [hi] … 1 cites 285ms lang✓
+  Q03 [es] … NO-MATCH 391ms lang✗
+  Q03 [fr] … NO-MATCH 388ms lang✗
+  Q03 [de] … 2 cites 311ms lang✗
+  Q03 [ja] … NO-MATCH 297ms lang✓
+  Q03 [zh] … 1 cites 594ms lang✗
+  Q03 [pt] … NO-MATCH 255ms lang✗
+  Q04 [en] … 3 cites 558ms lang✓
+  Q04 [hi] … 1 cites 200ms lang✓
+  Q04 [es] … NO-MATCH 399ms lang✗
+  Q04 [fr] … NO-MATCH 185ms lang✗
+  Q04 [de] … 1 cites 208ms lang✓
+  Q04 [ja] … 3 cites 157ms lang✓
+  Q04 [zh] … 1 cites 221ms lang✓
+  Q04 [pt] … 3 cites 366ms lang✗
+  Q05 [en] … 2 cites 150ms lang✓
+  Q05 [hi] … 2 cites 345ms lang✓
+  Q05 [es] … 3 cites 243ms lang✗
+  Q05 [fr] … NO-MATCH 704ms lang✗
+  Q05 [de] … 2 cites 419ms lang✗
+  Q05 [ja] … 2 cites 263ms lang✓
+  Q05 [zh] … 1 cites 149ms lang✓
+  Q05 [pt] … 3 cites 205ms lang✓
+  Q06 [en] … 1 cites 146ms lang✓
+  Q06 [hi] … NO-MATCH 234ms lang✓
+  Q06 [es] … NO-MATCH 180ms lang✗
+  Q06 [fr] … NO-MATCH 196ms lang✗
+  Q06 [de] … NO-MATCH 167ms lang✗
+  Q06 [ja] … NO-MATCH 404ms lang✓
+  Q06 [zh] … NO-MATCH 159ms lang✗
+  Q06 [pt] … NO-MATCH 231ms lang✗
+  Q07 [en] … 3 cites 291ms lang✓
+  Q07 [hi] … 3 cites 209ms lang✓
+  Q07 [es] … 3 cites 186ms lang✗
+  Q07 [fr] … 2 cites 224ms lang✗
+  Q07 [de] … 1 cites 297ms lang✓
+  Q07 [ja] … NO-MATCH 334ms lang✓
+  Q07 [zh] … NO-MATCH 317ms lang✗
+  Q07 [pt] … 3 cites 150ms lang✗
+  Q08 [en] … NO-MATCH 194ms lang✓
+  Q08 [hi] … NO-MATCH 305ms lang✓
+  Q08 [es] … NO-MATCH 181ms lang✗
+  Q08 [fr] … NO-MATCH 267ms lang✗
+  Q08 [de] … NO-MATCH 201ms lang✗
+  Q08 [ja] … NO-MATCH 273ms lang✓
+  Q08 [zh] … NO-MATCH 215ms lang✗
+  Q08 [pt] … NO-MATCH 261ms lang✗
+  Q09 [en] … 1 cites 285ms lang✓
+  Q09 [hi] … 3 cites 280ms lang✓
+  Q09 [es] … 3 cites 284ms lang✗
+  Q09 [fr] … 3 cites 280ms lang✗
+  Q09 [de] … 1 cites 182ms lang✓
+  Q09 [ja] … 3 cites 289ms lang✓
+  Q09 [zh] … 3 cites 212ms lang✓
+  Q09 [pt] … 1 cites 324ms lang✓
+  Q10 [en] … 2 cites 146ms lang✓
+  Q10 [hi] … NO-MATCH 412ms lang✓
+  Q10 [es] … 2 cites 242ms lang✗
+  Q10 [fr] … 3 cites 262ms lang✗
+  Q10 [de] … 1 cites 438ms lang✗
+  Q10 [ja] … 3 cites 275ms lang✓
+  Q10 [zh] … 2 cites 323ms lang✓
+  Q10 [pt] … 3 cites 264ms lang✗
+  Q11 [en] … 3 cites 265ms lang✓
+  Q11 [hi] … 3 cites 313ms lang✓
+  Q11 [es] … 1 cites 215ms lang✓
+  Q11 [fr] … 1 cites 854ms lang✗
+  Q11 [de] … 1 cites 414ms lang✗
+  Q11 [ja] … 1 cites 287ms lang✓
+  Q11 [zh] … NO-MATCH 532ms lang✗
+  Q11 [pt] … 1 cites 258ms lang✓
+
+wrote report.md, results.json and 88 answer files in C:\Users\Akshita\.gemini\antigravity\scratch\ip-tech-rag-assistant-upgraded\tests\e2e

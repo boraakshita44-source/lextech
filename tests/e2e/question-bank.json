@@ -1,0 +1,218 @@
+{
+  "note": "Question bank for end-to-end RAG verification. English question is the canonical query; other languages are translations of the same question.",
+  "languages": [
+    "en",
+    "hi",
+    "es",
+    "fr",
+    "de",
+    "ja",
+    "zh",
+    "pt"
+  ],
+  "questions": [
+    {
+      "id": "Q01",
+      "part": "A. Copyright infringement and account recovery",
+      "topic": "platform copyright strikes / appeal",
+      "en": "My YouTube channel has been terminated after receiving three copyright strikes. How can I appeal the termination and recover my channel?",
+      "hi": "मेरे YouTube चैनल को तीन कॉपीराइट स्ट्राइक मिलने के बाद समाप्त कर दिया गया है। मैं समाप्ति के विरुद्ध अपील कैसे कर सकता हूँ और अपना चैनल कैसे पुनः प्राप्त कर सकता हूँ?",
+      "es": "Mi canal de YouTube ha sido cancelado tras recibir tres advertencias por derechos de autor. ¿Cómo puedo apelar la cancelación y recuperar mi canal?",
+      "fr": "Ma chaîne YouTube a été résiliée après avoir reçu trois avertissements pour atteinte au droit d'auteur. Comment contester cette résiliation et récupérer ma chaîne ?",
+      "de": "Mein YouTube-Kanal wurde nach drei Urheberrechtsverwarnungen (Copyright Strikes) gesperrt. Wie kann ich gegen die Sperrung Widerspruch einlegen und meinen Kanal wiederherstellen?",
+      "ja": "YouTubeチャンネルが著作権侵害の3回のストライクにより削除されました。削除に対する異議申立てを行い、チャンネルを復旧するにはどうすればよいですか。",
+      "zh": "我的 YouTube 频道在收到三次版权警告后被终止。我该如何提出申诉并恢复我的频道？",
+      "pt": "Meu canal do YouTube foi encerrado após receber três advertências de direitos autorais. Como posso recorrer do encerramento e recuperar meu canal?"
+    },
+    {
+      "id": "Q02",
+      "part": "A. Copyright infringement and account recovery",
+      "topic": "social platform account reinstatement",
+      "en": "My Instagram business account has been disabled due to a copyright infringement complaint. How can I challenge the complaint and request account reinstatement?",
+      "hi": "कॉपीराइट उल्लंघन की शिकायत के कारण मेरा Instagram व्यावसायिक खाता अक्षम कर दिया गया है। मैं शिकायत को कैसे चुनौती दे सकता हूँ और खाता बहाल करने का अनुरोध कैसे कर सकता हूँ?",
+      "es": "Mi cuenta empresarial de Instagram ha sido desactivada debido a una denuncia por infracción de derechos de autor. ¿Cómo puedo impugnar la denuncia y solicitar la reactivación de la cuenta?",
+      "fr": "Mon compte professionnel Instagram a été désactivé à la suite d'une plainte pour contrefaçon de droit d'auteur. Comment contester cette plainte et demander le rétablissement du compte ?",
+      "de": "Mein Instagram-Business-Konto wurde wegen einer Urheberrechtsbeschwerde deaktiviert. Wie kann ich die Beschwerde anfechten und die Wiederherstellung des Kontos beantragen?",
+      "ja": "著作権侵害の申立てにより、私のInstagramビジネスアカウントが無効化されました。申立てに異議を唱え、アカウントの復元を申請するにはどうすればよいですか。",
+      "zh": "我的 Instagram 商业账号因版权侵权投诉被停用。我该如何对该投诉提出异议并申请恢复账号？",
+      "pt": "Minha conta comercial do Instagram foi desativada devido a uma denúncia de violação de direitos autorais. Como posso contestar a denúncia e solicitar a reativação da conta?"
+    },
+    {
+      "id": "Q03",
+      "part": "A. Copyright infringement and account recovery",
+      "topic": "DMCA counter-notification",
+      "en": "My GitHub repository has been removed following a DMCA takedown notice. How can I submit a counter-notification and restore my repository?",
+      "hi": "DMCA टेकडाउन नोटिस के बाद मेरा GitHub रिपॉज़िटरी हटा दिया गया है। मैं काउंटर-नोटिफिकेशन कैसे दाखिल करूँ और अपना रिपॉज़िटरी कैसे बहाल करूँ?",
+      "es": "Mi repositorio de GitHub ha sido eliminado tras una notificación de retirada DMCA. ¿Cómo puedo presentar una contranotificación y restaurar mi repositorio?",
+      "fr": "Mon dépôt GitHub a été supprimé à la suite d'une notification de retrait DMCA. Comment puis-je soumettre une contre-notification et rétablir mon dépôt ?",
+      "de": "Mein GitHub-Repository wurde nach einer DMCA-Takedown-Mitteilung entfernt. Wie kann ich eine Gegendarstellung (Counter-Notification) einreichen und mein Repository wiederherstellen?",
+      "ja": "DMCA削除通知により、私のGitHubリポジトリが削除されました。異議申立て（カウンターノーティフィケーション）を提出し、リポジトリを復元するにはどうすればよいですか。",
+      "zh": "我的 GitHub 仓库因 DMCA 下架通知被删除。我该如何提交反向通知（counter-notification）并恢复我的仓库？",
+      "pt": "Meu repositório no GitHub foi removido após uma notificação de remoção DMCA. Como posso enviar uma contranotificação e restaurar meu repositório?"
+    },
+    {
+      "id": "Q04",
+      "part": "A. Copyright infringement and account recovery",
+      "topic": "hosting suspension remedies",
+      "en": "My website has been suspended by its hosting provider after receiving a copyright complaint. What legal remedies are available to challenge the suspension?",
+      "hi": "कॉपीराइट शिकायत मिलने के बाद मेरी वेबसाइट को उसके होस्टिंग प्रदाता द्वारा निलंबित कर दिया गया है। निलंबन को चुनौती देने के लिए कौन-से कानूनी उपाय उपलब्ध हैं?",
+      "es": "Mi sitio web ha sido suspendido por su proveedor de alojamiento tras recibir una denuncia por derechos de autor. ¿Qué recursos legales existen para impugnar la suspensión?",
+      "fr": "Mon site web a été suspendu par son hébergeur après réception d'une plainte pour droit d'auteur. Quels recours juridiques permettent de contester cette suspension ?",
+      "de": "Meine Website wurde von ihrem Hosting-Anbieter nach einer Urheberrechtsbeschwerde gesperrt. Welche rechtlichen Rechtsbehelfe stehen gegen die Sperrung zur Verfügung?",
+      "ja": "著作権侵害の申立てを受けた後、私のウェブサイトがホスティング事業者により停止されました。停止に対抗するために利用できる法的救済手段は何ですか。",
+      "zh": "我的网站在收到版权投诉后被托管服务商暂停。有哪些法律救济途径可以用来挑战这一暂停？",
+      "pt": "Meu site foi suspenso pelo provedor de hospedagem após receber uma denúncia de direitos autorais. Quais recursos legais estão disponíveis para contestar a suspensão?"
+    },
+    {
+      "id": "Q05",
+      "part": "A. Copyright infringement and account recovery",
+      "topic": "false copyright claim / ownership proof",
+      "en": "Someone has filed a false copyright claim against my original mobile application. How can I establish ownership and get the complaint withdrawn?",
+      "hi": "किसी ने मेरे मूल मोबाइल एप्लिकेशन के विरुद्ध झूठा कॉपीराइट दावा दायर किया है। मैं स्वामित्व कैसे सिद्ध करूँ और शिकायत वापस कैसे करवाऊँ?",
+      "es": "Alguien ha presentado una reclamación falsa de derechos de autor contra mi aplicación móvil original. ¿Cómo puedo acreditar la titularidad y conseguir que se retire la reclamación?",
+      "fr": "Quelqu'un a déposé une fausse réclamation de droit d'auteur contre mon application mobile originale. Comment établir ma titularité et obtenir le retrait de la réclamation ?",
+      "de": "Jemand hat eine falsche Urheberrechtsbeschwerde gegen meine eigenständige mobile App eingereicht. Wie kann ich meine Urheberschaft nachweisen und den Rückzug der Beschwerde erreichen?",
+      "ja": "第三者が私の独自開発のモバイルアプリに対して虚偽の著作権申立てを行いました。権利の帰属を証明し、申立てを取り下げさせるにはどうすればよいですか。",
+      "zh": "有人针对我的原创移动应用提出了虚假的版权主张。我该如何证明权利归属并使该投诉撤回？",
+      "pt": "Alguém apresentou uma reivindicação falsa de direitos autorais contra meu aplicativo móvel original. Como posso comprovar a titularidade e obter a retirada da reclamação?"
+    },
+    {
+      "id": "Q06",
+      "part": "A. Copyright infringement and account recovery",
+      "topic": "Google Play IP removal appeal",
+      "en": "My Android application was removed from Google Play because of an intellectual property violation. What steps should I take to appeal the decision?",
+      "hi": "बौद्धिक संपदा उल्लंघन के कारण मेरा Android एप्लिकेशन Google Play से हटा दिया गया है। इस निर्णय के विरुद्ध अपील करने के लिए मुझे कौन-से कदम उठाने चाहिए?",
+      "es": "Mi aplicación de Android fue retirada de Google Play por una infracción de propiedad intelectual. ¿Qué pasos debo seguir para apelar la decisión?",
+      "fr": "Mon application Android a été retirée de Google Play pour violation de propriété intellectuelle. Quelles démarches dois-je entreprendre pour faire appel de cette décision ?",
+      "de": "Meine Android-App wurde wegen einer Verletzung geistigen Eigentums aus Google Play entfernt. Welche Schritte sollte ich einleiten, um gegen die Entscheidung Einspruch zu erheben?",
+      "ja": "知的財産権の侵害を理由に、私のAndroidアプリがGoogle Playから削除されました。決定に対して異議申立てを行うには、どのような手続きを取るべきですか。",
+      "zh": "我的 Android 应用因知识产权侵权被从 Google Play 下架。我应该采取哪些步骤对该决定提出申诉？",
+      "pt": "Meu aplicativo Android foi removido do Google Play devido a uma violação de propriedade intelectual. Quais passos devo tomar para recorrer da decisão?"
+    },
+    {
+      "id": "Q07",
+      "part": "B. Software development and intellectual property",
+      "topic": "freelancer code ownership / IP assignment",
+      "en": "I hired a freelance developer to build my startup's application, but our agreement does not contain an intellectual property assignment clause. Who owns the source code?",
+      "hi": "मैंने अपने स्टार्टअप का एप्लिकेशन बनाने के लिए एक फ्रीलांस डेवलपर नियुक्त किया, लेकिन हमारे समझौते में बौद्धिक संपदा समनुदेशन (assignment) खंड नहीं है। स्रोत कोड का स्वामी कौन है?",
+      "es": "Contraté a un desarrollador freelance para crear la aplicación de mi startup, pero nuestro acuerdo no incluye una cláusula de cesión de propiedad intelectual. ¿Quién es dueño del código fuente?",
+      "fr": "J'ai engagé un développeur indépendant pour créer l'application de ma startup, mais notre contrat ne comporte pas de clause de cession de propriété intellectuelle. À qui appartient le code source ?",
+      "de": "Ich habe einen freiberuflichen Entwickler mit der App meines Startups beauftragt, aber unser Vertrag enthält keine Klausel zur Übertragung geistiger Eigentumsrechte. Wem gehört der Quellcode?",
+      "ja": "スタートアップのアプリ開発をフリーランスの開発者に依頼しましたが、契約書に知的財産権の譲渡条項がありません。ソースコードの権利者は誰ですか。",
+      "zh": "我聘请了一名自由职业开发者来开发我初创公司的应用，但我们的协议中没有知识产权转让条款。源代码归谁所有？",
+      "pt": "Contratei um desenvolvedor freelancer para criar o aplicativo da minha startup, mas nosso contrato não contém cláusula de cessão de propriedade intelectual. Quem é o titular do código-fonte?"
+    },
+    {
+      "id": "Q08",
+      "part": "B. Software development and intellectual property",
+      "topic": "ex-employee source code theft",
+      "en": "A former employee copied our company's proprietary source code before leaving and started selling a similar product. What legal action can we take?",
+      "hi": "एक पूर्व कर्मचारी ने कंपनी छोड़ने से पहले हमारा स्वामित्व वाला स्रोत कोड कॉपी किया और समान उत्पाद बेचना शुरू कर दिया। हम कौन-सी कानूनी कार्रवाई कर सकते हैं?",
+      "es": "Un ex empleado copió el código fuente propietario de nuestra empresa antes de irse y comenzó a vender un producto similar. ¿Qué acciones legales podemos emprender?",
+      "fr": "Un ancien salarié a copié le code source propriétaire de notre entreprise avant de partir et a commencé à vendre un produit similaire. Quelles actions en justice pouvons-nous engager ?",
+      "de": "Ein ehemaliger Mitarbeiter hat vor seinem Ausscheiden unseren proprietären Quellcode kopiert und begann, ein ähnliches Produkt zu verkaufen. Welche rechtlichen Schritte können wir einleiten?",
+      "ja": "元従業員が退職前に当社の独自ソースコードを複製し、類似製品の販売を開始しました。どのような法的措置を取ることができますか。",
+      "zh": "一名前员工在离职前复制了公司的专有源代码，并开始销售类似产品。我们可以采取哪些法律行动？",
+      "pt": "Um ex-funcionário copiou o código-fonte proprietário da nossa empresa antes de sair e começou a vender um produto semelhante. Que medidas legais podemos tomar?"
+    },
+    {
+      "id": "Q09",
+      "part": "B. Software development and intellectual property",
+      "topic": "UI / database / functionality copying",
+      "en": "A competitor has copied my website's UI, database structure and application functionality. Which elements are protected under copyright law?",
+      "hi": "एक प्रतिस्पर्धी ने मेरी वेबसाइट का UI, डेटाबेस संरचना और एप्लिकेशन कार्यक्षमता कॉपी की है। कॉपीराइट कानून के अंतर्गत कौन-से तत्व संरक्षित हैं?",
+      "es": "Un competidor ha copiado la interfaz de usuario, la estructura de la base de datos y la funcionalidad de mi sitio web. ¿Qué elementos están protegidos por el derecho de autor?",
+      "fr": "Un concurrent a copié l'interface utilisateur, la structure de la base de données et les fonctionnalités de mon site. Quels éléments sont protégés par le droit d'auteur ?",
+      "de": "Ein Wettbewerber hat die Benutzeroberfläche, die Datenbankstruktur und die Funktionalität meiner Website kopiert. Welche Elemente sind urheberrechtlich geschützt?",
+      "ja": "競合他社が私のウェブサイトのUI、データベース構造、アプリケーション機能を複製しました。著作権法で保護される要素はどれですか。",
+      "zh": "竞争对手复制了我网站的用户界面、数据库结构和应用功能。哪些要素受版权法保护？",
+      "pt": "Um concorrente copiou a interface do usuário, a estrutura do banco de dados e a funcionalidade do meu site. Quais elementos são protegidos pela lei de direitos autorais?"
+    },
+    {
+      "id": "Q10",
+      "part": "B. Software development and intellectual property",
+      "topic": "open-source libraries commercial sale",
+      "en": "Can I commercially sell software developed using open-source libraries without obtaining separate permission from every library author?",
+      "hi": "क्या मैं प्रत्येक लाइब्रेरी लेखक से अलग अनुमति लिए बिना ओपन-सोर्स लाइब्रेरीज़ का उपयोग करके विकसित सॉफ़्टवेयर व्यावसायिक रूप से बेच सकता हूँ?",
+      "es": "¿Puedo vender comercialmente un software desarrollado con bibliotecas de código abierto sin obtener permiso por separado de cada autor de biblioteca?",
+      "fr": "Puis-je vendre commercialement un logiciel développé avec des bibliothèques open source sans obtenir l'autorisation individuelle de chaque auteur de bibliothèque ?",
+      "de": "Kann ich Software, die mit Open-Source-Bibliotheken entwickelt wurde, kommerziell verkaufen, ohne die separate Erlaubnis jedes Bibliotheksautors einzuholen?",
+      "ja": "オープンソースライブラリを用いて開発したソフトウェアを、各ライブラリの著作者から個別の許諾を得ることなく商業的に販売できますか。",
+      "zh": "我能否销售使用开源库开发的软件，而无需逐一取得每个库作者的单独许可？",
+      "pt": "Posso vender comercialmente um software desenvolvido com bibliotecas de código aberto sem obter permissão separada de cada autor de biblioteca?"
+    },
+    {
+      "id": "Q11",
+      "part": "B. Software development and intellectual property",
+      "topic": "startup source code protection strategy",
+      "en": "How can a software startup legally protect its source code, algorithms, business logic and proprietary technical documentation?",
+      "hi": "एक सॉफ़्टवेयर स्टार्टअप अपने स्रोत कोड, एल्गोरिदम, बिज़नेस लॉजिक और स्वामित्व वाले तकनीकी दस्तावेज़ों को कानूनी रूप से कैसे सुरक्षित कर सकता है?",
+      "es": "¿Cómo puede una startup de software proteger legalmente su código fuente, algoritmos, lógica de negocio y documentación técnica propietaria?",
+      "fr": "Comment une startup logicielle peut-elle protéger juridiquement son code source, ses algorithmes, sa logique métier et sa documentation technique propriétaire ?",
+      "de": "Wie kann ein Software-Startup seinen Quellcode, seine Algorithmen, seine Geschäftslogik und seine proprietäre technische Dokumentation rechtlich schützen?",
+      "ja": "ソフトウェアスタートアップが、ソースコード、アルゴリズム、ビジネスロジック、独自の技術文書を法的に保護するにはどうすればよいですか。",
+      "zh": "软件初创公司如何合法保护其源代码、算法、业务逻辑和专有技术文档？",
+      "pt": "Como uma startup de software pode proteger legalmente seu código-fonte, algoritmos, lógica de negócios e documentação técnica proprietária?"
+    },
+    {
+      "id": "Q12",
+      "part": "C. Patents and software innovation",
+      "topic": "ai/ml patent eligibility in india",
+      "en": "Can I patent an AI-based healthcare prediction system in India, and what requirements must it satisfy under Section 3(k) of the Patents Act?"
+    },
+    {
+      "id": "Q13",
+      "part": "C. Patents and software innovation",
+      "topic": "ml algorithm patentability",
+      "en": "My company developed a new machine-learning algorithm for detecting cybersecurity threats. How can we determine whether it qualifies for patent protection?"
+    },
+    {
+      "id": "Q14",
+      "part": "C. Patents and software innovation",
+      "topic": "challenging a patent application",
+      "en": "Someone has filed a patent application for technology similar to my existing software invention. How can I challenge the application?"
+    },
+    {
+      "id": "Q15",
+      "part": "C. Patents and software innovation",
+      "topic": "software patent filing documents india",
+      "en": "What documents, technical descriptions, and evidence are required to file a software-related patent application in India?"
+    },
+    {
+      "id": "Q16",
+      "part": "C. Patents and software innovation",
+      "topic": "existing algorithm new technical solution",
+      "en": "Can an application developed using an existing algorithm receive patent protection if it introduces a new technical solution?"
+    },
+    {
+      "id": "Q17",
+      "part": "D. Trademark and brand protection",
+      "topic": "fake website trademark infringement",
+      "en": "Someone is operating a fake website using my registered company's trademark and logo. How can I stop the infringement?"
+    },
+    {
+      "id": "Q18",
+      "part": "D. Trademark and brand protection",
+      "topic": "trademark rejection similar mark",
+      "en": "My startup's trademark application was rejected because another company owns a similar mark. What options are available to challenge the rejection?"
+    },
+    {
+      "id": "Q19",
+      "part": "D. Trademark and brand protection",
+      "topic": "competitor registered business name",
+      "en": "A competitor registered my business name as a trademark and is demanding that I stop using it. What legal remedies are available?"
+    },
+    {
+      "id": "Q20",
+      "part": "D. Trademark and brand protection",
+      "topic": "register software product brand india",
+      "en": "How can I register and protect the name, logo, and brand identity of my newly developed software product in India?"
+    },
+    {
+      "id": "Q21",
+      "part": "D. Trademark and brand protection",
+      "topic": "counterfeit software products",
+      "en": "Someone is selling counterfeit software products using my company's brand name. How can I report and legally challenge the infringement?"
+    }
+  ]
+}

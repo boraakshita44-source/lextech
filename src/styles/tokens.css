@@ -1,0 +1,150 @@
+/* Design tokens — LexTech AI
+   Palette: hero red (#FF3B2B), ink black (#0B0B0B), paper white (#F4F2EE),
+   modal gray (#E8E6E1), handwriting blue (#2B2BE0). */
+
+:root {
+  /* Typography */
+  --font-display: 'Anton', 'Arial Narrow', Impact, sans-serif;
+  --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-hand: 'Caveat', 'Segoe Script', cursive;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.8125rem;   /* 13px */
+  --text-base: 0.9375rem; /* 15px */
+  --text-md: 1rem;        /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.375rem;    /* 22px */
+  --text-2xl: 1.75rem;    /* 28px */
+
+  /* Spacing Scale (4px / 8px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Radius System */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-full: 9999px;
+
+  /* Z-index Scale */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-drawer-backdrop: 40;
+  --z-drawer: 50;
+  --z-popover: 60;
+  --z-modal: 70;
+
+  /* Brand Palette Core */
+  --brand-black: #0b0b0b;
+  --brand-white: #ffffff;
+  --brand-red: #ff3b2b;
+  --brand-red-hover: #e92d1e;
+  --brand-ink: #0b0b0b;
+  --brand-paper: #f4f2ee;
+  --brand-gray: #e8e6e1;
+  --brand-blue: #2b2be0;
+
+  /* Legacy accent names used by the workspace styles. */
+  --brand-lime: var(--brand-red);
+  --brand-lime-hover: var(--brand-red-hover);
+
+  /* Light Theme Surface & Ink Tokens */
+  --bg-canvas: #f4f2ee;
+  --bg-surface: #ffffff;
+  --bg-surface-elevated: #ffffff;
+  --bg-surface-recessed: #efece6;
+  --bg-sidebar: #0b0b0b;
+  --bg-sidebar-surface: #17171a;
+  --bg-sidebar-hover: #222226;
+
+  --text-primary: #0b0b0b;
+  --text-secondary: #3b3b42;
+  --text-muted: #666670;
+  --text-on-lime: #0b0b0b;
+  --text-sidebar: #f4f2ee;
+  --text-sidebar-muted: #a3a3ad;
+
+  --border-hairline: #e2ded6;
+  --border-strong: #cbc6bc;
+  --border-sidebar: rgba(255, 255, 255, 0.1);
+
+  /* Accessible Accent Tokens (Light Theme) */
+  --accent-primary: #ff3b2b;
+  --accent-primary-hover: #e92d1e;
+  --accent-ink: #a3261a;         /* WCAG AA red-ink on white surfaces */
+  --accent-soft: #ffeae7;
+  --accent-border: #ffb4ab;
+
+  /* Semantic Status Tokens */
+  --status-low-bg: #eefbe6;
+  --status-low-fg: #166534;
+  --status-low-border: #bbf7d0;
+  --status-med-bg: #fef9e7;
+  --status-med-fg: #92400e;
+  --status-med-border: #fde68a;
+  --status-high-bg: #fef2f2;
+  --status-high-fg: #991b1b;
+  --status-high-border: #fecaca;
+
+  /* Restrained Shadows */
+  --shadow-xs: 0 1px 2px rgba(11, 11, 11, 0.04);
+  --shadow-popover: 0 12px 32px rgba(11, 11, 11, 0.12);
+  --shadow-modal: 0 24px 48px rgba(11, 11, 11, 0.18);
+
+  --focus-ring: 0 0 0 2px var(--bg-surface), 0 0 0 4px #0b0b0b;
+}
+
+[data-theme='dark'] {
+  --bg-canvas: #0b0b0b;
+  --bg-surface: #141416;
+  --bg-surface-elevated: #1a1a1d;
+  --bg-surface-recessed: #0e0e10;
+  --bg-sidebar: #050506;
+  --bg-sidebar-surface: #141416;
+  --bg-sidebar-hover: #1e1e22;
+
+  --text-primary: #f4f2ee;
+  --text-secondary: #d6d4ce;
+  --text-muted: #9c9ca6;
+  --text-on-lime: #0b0b0b;
+  --text-sidebar: #f4f2ee;
+  --text-sidebar-muted: #a3a3ad;
+
+  --border-hairline: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --border-sidebar: rgba(255, 255, 255, 0.09);
+
+  /* Accessible Accent Tokens (Dark Theme) */
+  --accent-primary: #ff3b2b;
+  --accent-primary-hover: #ff5a4d;
+  --accent-ink: #ff8a7f;         /* Soft red ink on #0B0B0B */
+  --accent-soft: rgba(255, 59, 43, 0.14);
+  --accent-border: rgba(255, 59, 43, 0.38);
+
+  --status-low-bg: rgba(74, 222, 128, 0.12);
+  --status-low-fg: #86efac;
+  --status-low-border: rgba(74, 222, 128, 0.28);
+  --status-med-bg: rgba(245, 158, 11, 0.14);
+  --status-med-fg: #fbbf24;
+  --status-med-border: rgba(245, 158, 11, 0.3);
+  --status-high-bg: rgba(244, 63, 94, 0.14);
+  --status-high-fg: #fda4af;
+  --status-high-border: rgba(244, 63, 94, 0.32);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-popover: 0 16px 36px rgba(0, 0, 0, 0.55);
+  --shadow-modal: 0 28px 56px rgba(0, 0, 0, 0.72);
+
+  --focus-ring: 0 0 0 2px var(--bg-canvas), 0 0 0 4px #ff3b2b;
+}
