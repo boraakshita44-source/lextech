@@ -438,8 +438,8 @@ export function createApp({
 const isDirectRun = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 if (isDirectRun) {
   const PORT = Number(process.env.PORT) || 3001;
-  // Render (and most hosts) need the server to bind on all interfaces.
-  const HOST = process.env.HOST || (process.env.NODE_ENV === 'production' ? '0.0.0.0' : '127.0.0.1');
+  // Hosts set PORT and need the server to bind on all interfaces.
+  const HOST = process.env.HOST || (process.env.PORT ? '0.0.0.0' : '127.0.0.1');
   const store = createWorkspaceStore();
   store
     .init()
