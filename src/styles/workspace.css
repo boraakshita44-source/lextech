@@ -2074,50 +2074,74 @@
     linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
 }
 
-/* Responsive */
-@media (max-width: 900px) {
-  .hub-main {
+/* Responsive: phones, narrow windows and short viewports */
+@media (max-width: 900px), (max-height: 639px) {
+  .hub {
+    display: flex;
     flex-direction: column;
-    padding: 24px 20px 0;
-    overflow: auto;
+    height: 100%;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+  .hub-main {
+    flex: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+    padding: 24px 20px 28px;
+    overflow: visible;
   }
   .hub-left {
     flex: none;
     max-width: none;
     width: auto;
-    padding-bottom: 16px;
+    padding-bottom: 0;
   }
   .hub-title { font-size: 52px; }
-  .hub-stage-area { display: none; }
+  .hub-stage-area {
+    display: block;
+    flex: none;
+    width: 100%;
+    overflow: visible;
+  }
+  .hub-scene {
+    width: 100%;
+    height: auto;
+    transform: none !important;
+    overflow: visible;
+  }
+  .hub-scene-inner {
+    position: static;
+    width: auto;
+    height: auto;
+    transform: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .hub-ring,
+  .hub-bubble,
+  .hub-hand,
+  .hub-cursor {
+    display: none;
+  }
   .hub-card {
     position: static !important;
     transform: none !important;
     width: 100% !important;
-    max-width: 360px;
-    margin: 12px auto;
+    max-width: 420px;
+    margin: 0 auto;
     height: auto !important;
+    min-height: 0;
   }
-  .hub-footer { padding: 16px 20px; height: auto; flex-wrap: wrap; gap: 8px; justify-content: center; text-align: center; }
+  .hub-footer { flex: none; padding: 16px 20px; height: auto; flex-wrap: wrap; gap: 8px; justify-content: center; text-align: center; }
   .hub-progress { width: 30%; }
+  .hub-footer-center { display: none; }
   .ws-topbar { height: auto; padding: 16px 20px; flex-wrap: wrap; }
   .ws-topbar-chips { margin-left: 0; width: 100%; overflow-x: auto; }
   .ws-avatar-name { display: none; }
   .ws-pill-group { flex-wrap: wrap; }
-}
-
-/* Short viewport: fall back to page scroll */
-@media (max-height: 639px) {
-  .hub {
-    height: auto;
-    min-height: 100dvh;
-    overflow: auto;
-  }
-  .hub-main {
-    overflow: visible;
-  }
-  .hub-stage-area {
-    display: none;
-  }
 }
 
 /* Recent sessions row count by viewport height */

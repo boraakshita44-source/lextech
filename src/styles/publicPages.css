@@ -188,9 +188,21 @@
   max-width: 400px;
 }
 
+.auth-mobile-bar {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
 .auth-mobile-brand {
   display: none;
-  margin-bottom: 24px;
+  margin-bottom: 0;
+}
+
+.auth-mobile-back {
+  flex-shrink: 0;
 }
 
 .auth-form-box h1 {
@@ -487,6 +499,10 @@
 
   .auth-visual {
     display: none;
+  }
+
+  .auth-mobile-bar {
+    display: flex;
   }
 
   .auth-mobile-brand {

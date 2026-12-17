@@ -164,14 +164,20 @@ export default function AuthPage({ mode = 'login' }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.25 }}
         >
-          <div className="auth-mobile-brand">
-            <Link to="/" className="auth-visual-brand">
-              <span className="auth-mark" aria-hidden="true">
-                <Scale size={15} strokeWidth={2.2} />
-              </span>
-              <span>
-                <strong>LexTech AI</strong>
-              </span>
+          <div className="auth-mobile-bar">
+            <div className="auth-mobile-brand">
+              <Link to="/" className="auth-visual-brand">
+                <span className="auth-mark" aria-hidden="true">
+                  <Scale size={15} strokeWidth={2.2} />
+                </span>
+                <span>
+                  <strong>LexTech AI</strong>
+                </span>
+              </Link>
+            </div>
+            <Link to="/" className="auth-back-link auth-mobile-back">
+              <ArrowLeft size={14} strokeWidth={1.8} aria-hidden="true" />
+              <span>Back to home</span>
             </Link>
           </div>
 
