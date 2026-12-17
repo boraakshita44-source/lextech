@@ -494,6 +494,12 @@ export default function App() {
 
         {activeTab === 'assistant' && !showLauncher && (
           <div className="workspace-split">
+            <button
+              type="button"
+              className={`inspector-backdrop ${mobileEvidenceOpen ? 'open' : ''}`}
+              aria-label="Close evidence panel"
+              onClick={() => setMobileEvidenceOpen(false)}
+            />
             <ChatWorkspace
               messages={messages}
               input={input}

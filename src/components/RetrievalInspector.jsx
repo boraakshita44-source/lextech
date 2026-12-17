@@ -37,12 +37,11 @@ export function RetrievalInspector({
           {onCloseMobile && (
             <button
               type="button"
-              className="lt-btn lt-btn-ghost lt-btn-sm mobile-evidence-btn"
+              className="lt-btn lt-btn-ghost lt-btn-sm mobile-evidence-btn inspector-close-btn"
               onClick={onCloseMobile}
               aria-label="Close evidence panel"
-              style={{ padding: 4 }}
             >
-              <X size={15} strokeWidth={1.8} />
+              <X size={20} strokeWidth={2} />
             </button>
           )}
         </div>
