@@ -1278,6 +1278,7 @@ textarea {
 
 @media (max-width: 1120px) {
   .workspace-split {
+    position: relative;
     grid-template-columns: minmax(0, 1fr);
   }
 
@@ -1286,7 +1287,7 @@ textarea {
   }
 
   .inspector-pane {
-    position: fixed;
+    position: absolute;
     top: 0;
     right: 0;
     bottom: 0;
@@ -1295,7 +1296,6 @@ textarea {
     transform: translateX(100%);
     transition: transform 0.22s ease;
     box-shadow: var(--shadow-modal);
-    padding-top: env(safe-area-inset-top, 0px);
     padding-bottom: env(safe-area-inset-bottom, 0px);
   }
 
@@ -1325,7 +1325,7 @@ textarea {
 
   .inspector-backdrop.open {
     display: block;
-    position: fixed;
+    position: absolute;
     inset: 0;
     z-index: var(--z-drawer-backdrop);
     background: rgba(11, 11, 12, 0.56);
